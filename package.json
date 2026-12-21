@@ -27,8 +27,8 @@
     "quality:smoke": "node scripts/quality/smoke.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/node": "2.1.2",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/node": "2.1.3",
+    "@modelcontextprotocol/server": "2.6.0",
     "@react-three/fiber": "^9.8.2",
     "@remotion/player": "4.0.540",
     "@remotion/three": "4.0.540",
@@ -39,7 +39,7 @@
     "zod": "^4.0.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/client": "2.6.0",
     "@remotion/cli": "4.0.540",
     "@types/node": "^24.19.2",
     "@types/react": "^19.0.0",
