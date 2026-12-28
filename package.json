@@ -35,7 +35,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.540",
-    "three": "0.187.0",
+    "three": "0.188.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
@@ -44,7 +44,7 @@
     "@types/node": "^24.19.2",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "@vitejs/plugin-react": "^6.2.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
